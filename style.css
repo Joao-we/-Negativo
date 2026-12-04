@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+    grid-row: 30% auto 15%;
+}
+
+header{
+    grid-column: 1/1;
+    display: grid;
+    grid-template-rows: auto auto;
+}
+
+.cimaHeader{
+    grid-row: 1/1;
+    display: grid;
+    background-color: blue;
+    grid-column: 25% 45% 30%;
+}
+nav{
+    display: flex;
+    grid-column: 3/3;
+}   
+
+.imgHeader{
+    /* background-image: url('./assets/planoFundo.jpg'); */
+    background-size: cover;      
+    background-position: center; 
+    background-repeat: no-repeat;
+    height: 100%;
+    grid-row: 2/2;
+}
