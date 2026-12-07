@@ -2,27 +2,30 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;  
 }
 
 body {
     display: grid;
-    grid-template-rows: 30% auto 20%;
+    grid-template-rows: 380px auto 20%;
 }
 
 header {
     grid-row: 1/1;
     display: grid;
-    grid-template-rows: 15% 85%;
+    grid-template-rows: 22% auto;
+    height: 380px;
 }
 
 .cimaHeader {
-    background-color: blue;
+    background-color: rgb(64, 64, 255); 
     height: 90px;
     display: grid;
     grid-template-columns: 25% 20% 55%;
     align-items: center;
 }
+
+
 
 .imgCima {
     margin: 10px 0 0 30px;
@@ -35,7 +38,6 @@ header {
 nav{
     display: flex;
     justify-content: space-evenly;
-
     grid-column: 3/3;
 }
 
@@ -45,8 +47,75 @@ nav a{
     font-size: 20px;
 }
 
+nav a:hover{
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    text-decoration: underline;
+}
+
+.imgHeader{
+    background: linear-gradient(100deg, rgb(155, 173, 255), rgb(255, 255, 132), rgb(112, 255, 255));
+    color: white;
+    padding: 20px 40px;
+    height: 300px;
+}
+
+.imgHeader h1{
+    font-size: 50px;
+    width: 1200px;
+    margin-top: 20px 0 0 0;
+}
+
+.corH1{
+    color: cyan;
+}
+
+.imgHeader p{
+    font-size: 23px;
+    margin-top: 20px;
+    width: 700px;
+}
+
+.imgHeader button{
+    margin-top: 30px;
+    padding: 10px;
+    background-color: aqua;
+    border: none;
+    border-radius: 18px;
+    font-size: 15px;
+}
+
+.imgHeader button a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
 main {
     grid-row: 2/2;
+}
+
+main h1{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.containers{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 10px;
+}
+
+.imgContainers{
+    width: 70px;
+}
+
+.container1{
+    border: 2px solid gray;
+    padding: 10px;
+    width: 450px;
+    border-radius: 15px;
 }
 
 footer {
