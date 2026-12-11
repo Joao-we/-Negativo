@@ -125,6 +125,54 @@ main h1{
     gap: 20px;
 }
 
+.informacao{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+}
+
+.informacaoTexto{
+    margin-left: 150px;
+    grid-column: 1
+}
+
+.informacaoTexto h2{
+    font-size: 30px;
+}
+
+.informacaoTexto ul{
+    font-size: 25px;
+}
+
+.informacaoImg img{
+    width: 1000px;
+    grid-column: 2;
+}
+
+.tabela{
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+table{
+    margin-top: 20px;
+    width: 950px;
+    border-collapse: collapse;
+}
+
+
+
+th, td{
+    border: 1px solid black;
+}
+
+th{
+    background-color: darkblue;
+    color: white;
+}
 footer {
     grid-row: 3/3;
 }
